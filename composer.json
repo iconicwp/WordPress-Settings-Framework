@@ -1,12 +1,16 @@
 {
-    "name": "iconicwp/wordpress-settings-framework",
+    "name": "ppfeufer/wp-settings-framework",
+    "description": "WordPress Settings Framework",
     "authors": [
         {
-            "name": "Iconic",
-            "email": "support@iconicwp.com"
+            "name": "Peter Pfeufer",
+            "email": "develop@ppfeufer.de"
         }
     ],
+    "require": {
+        "php": ">=8.4"
+    },
     "require-dev": {
-        "woocommerce/woocommerce-sniffs": "^0.1.0"
+        "squizlabs/php_codesniffer": "^4.0"
     }
 }

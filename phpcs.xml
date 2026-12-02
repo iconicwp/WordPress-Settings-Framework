@@ -1,27 +1,18 @@
 <?xml version="1.0"?>
-<ruleset name="WooCommerce Coding Standards">
-    <description>Generally-applicable sniffs for WooCommerce plugins</description>
-
-    <!-- Configs -->
-    <config name="minimum_supported_wp_version" value="4.7"/>
-    <config name="testVersion" value="5.6-"/>
-
-    <!-- Rules -->
-    <rule ref="WordPress">
-        <exclude name="WordPress.Files.FileName.NotHyphenatedLowercase"/>
-        <exclude name="WordPress.Files.FileName.InvalidClassFileName"/>
+<ruleset name="Qbus WordPress">
+    <rule ref="Generic.Files.LineLength.TooLong">
+        <severity>0</severity>
     </rule>
-
-    <rule ref="WooCommerce-Core"/>
-    <rule ref="PHPCompatibility"/>
-
-    <!-- Args -->
-    <arg name="extensions" value="php"/>
-    <arg value="s"/>
-
-    <!-- Excludes -->
-    <exclude-pattern>*/dev-lib/*</exclude-pattern>
-    <exclude-pattern>*/node_modules/*</exclude-pattern>
-    <exclude-pattern>*/vendor/*</exclude-pattern>
-    <exclude-pattern>.github/</exclude-pattern>
+    <rule name="PSR1">
+        <exclude name="PSR1.Files.SideEffects" />
+        <exclude name="PSR1.Files.SideEffects.FoundWithSymbols" />
+    </rule>
+    <rule ref="PSR2">
+        <exclude name="Squiz.Functions.MultiLineFunctionDeclaration.BraceOnSameLine" />
+        <exclude name="PSR2.Classes.ClassDeclaration.OpenBraceNewLine" />
+    </rule>
+    <rule ref="Generic.Functions.OpeningFunctionBraceKernighanRitchie" />
+    <rule ref="Generic.Arrays.DisallowLongArraySyntax.Found">
+        <type>error</type>
+    </rule>
 </ruleset>

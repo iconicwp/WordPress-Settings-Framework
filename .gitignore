@@ -1,3 +1,8 @@
-.idea
-.DS_Store
-/vendor/
+/node_modules*
+/vendor*
+/wp-settings-framework.zip
+
+/*.min.css
+/*.min.css.map
+/*.min.js
+/*.min.js.map

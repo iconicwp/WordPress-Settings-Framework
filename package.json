@@ -1,0 +1,16 @@
+{
+    "name": "@ppfeufer/wp-settings-framework",
+    "description": "WordPress Settings Framework",
+    "version": "2.0.0",
+    "type": "module",
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@stylistic/eslint-plugin": "^6.0.0",
+        "eslint": "^10.16.0",
+        "globals": "^17.15.0",
+        "sass": "^1.108.2",
+        "stylelint": "^17.16.0",
+        "stylelint-config-standard": "^40.0.0",
+        "terser": "^5.51.4"
+    }
+}
